@@ -1,0 +1,273 @@
+
+:root{
+--blanc: #ffffff;
+--noir : #000000;
+--beige: #3a330f;
+--jaune:#ffee00;
+--bleu:#01f7ff;
+}
+
+*{
+padding: 0;
+margin: 0;
+}
+
+.logo{
+    width: 90px;
+}
+
+.navbar{
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: var(--blanc);
+padding-bottom: 30px;
+padding-top: 30px;
+padding-left: 40px;
+padding-right: 40px;
+
+}
+
+.menu{
+display: flex;
+gap: 20px;
+
+}
+
+.menu a{
+text-decoration: none;
+color: var(--noir);
+font-size: 1.2rem;
+font-family: Arial, sans-serif;
+font-weight: lighter;
+font-style: italic;
+transition: all 2s ease;
+word-spacing: 10px;
+}
+
+.menu a:hover{
+
+color: var(--bleu);
+}
+
+/*style accueil*/
+#accueil{
+background-image:   linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url(image/fond\ image.webp);
+     
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+padding: 70px 70px 80px 80px;
+text-align:center ;
+ }
+
+
+
+#accueil h2{
+text-align: center;
+font-weight: bolder;
+font-size: 1.8rem; 
+letter-spacing: 2px;
+color: var(--blanc);
+}
+
+#accueil p{
+text-align: center;
+color: var(--blanc);
+font-weight: lighter;
+font-size: 1rem;
+padding-top: 30px;
+}
+
+.btn{
+   display: inline-block;   
+    margin-top: 30px;
+    padding: 12px 25px;
+    color: var(--noir);
+    border: 2px solid var(--noir);
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 2s ease;
+    background-color: var(--blanc);
+    
+    }
+
+     .btn:hover{
+        background-color: var(--bleu);
+     }
+/*style à propos*/
+#apropos{
+    padding: 80px 40px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#apropos h2{
+    font-size: 2rem;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+#apropos h2::after{
+
+    width: 60px;
+    height: 4px;
+    background-color: var(--bleu);
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+#apropos p{
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    color: var(--noir);
+}
+
+/* style projets*/
+#projets{
+    padding: 80px 40px;
+    text-align: center;
+    background-color:var(--blanc);
+}
+
+
+.projects-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.project-card{
+    background-color: var(--blanc);
+    padding: 30px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+}
+
+
+/*style competence*/
+#competences{
+    padding: 80px 40px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+#competences h2{
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+
+.competence{
+    margin-top: 30px;
+}
+
+
+.competence span{
+    display: inline-block;
+    background-color: var(--bleu);
+    color: var(--noir);
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+
+.competence span:hover{
+    background-color: var(--noir);
+    color: var(--blanc);
+    transform: scale(1.1);
+}
+
+
+/*style contact*/
+#contact{
+    padding: 80px 20px;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact form{
+    background-color: var(--blanc);
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#contact h4{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.6rem;
+}
+
+
+#contact input,
+#contact textarea{
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 1px solid var(--noir);
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#contact input:focus,
+#contact textarea:focus{
+    border-color: var(--bleu);
+    box-shadow: 0 0 5px var(--bleu);
+}
+
+
+.btn-contact{
+    width: 100%;
+    padding: 12px;
+    background-color: var(--bleu);
+    color: var(--noir);
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-contact:hover{
+    background-color: var(--noir);
+    color: var(--blanc);
+}
+
+/*style footer*/
+
+footer{
+    background-color: var(--noir);
+    color: var(--blanc);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+
+
+
+
